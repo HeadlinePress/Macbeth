@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Macbeth: Sequence of Events</title>
+<style>
+:root{--bg:#faf7f2;--fg:#1f1a17;--card:#fff;--bd:#d9cfc2;--ac:#7a1f2b;--ok:#1f7a4d;--no:#b4531a;--sel:#fff3c4;--fs:20px;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b1718;--fg:#f3ece6;--card:#2a2425;--bd:#4a3f40;--ac:#e07a8a;--ok:#5fd08f;--no:#f0a066;--sel:#4a4020}}
+:root[data-theme="dark"]{--bg:#1b1718;--fg:#f3ece6;--card:#2a2425;--bd:#4a3f40;--ac:#e07a8a;--ok:#5fd08f;--no:#f0a066;--sel:#4a4020}
+:root[data-hc="1"]{--bg:#000;--fg:#fff;--card:#000;--bd:#fff;--ac:#ffd400;--ok:#00ff8c;--no:#ff9d4d;--sel:#333}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font:var(--fs)/1.45 "Atkinson Hyperlegible",Verdana,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:14px}
+h1{font-size:1.4em;margin:.2em 0}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+button{font:inherit;color:var(--fg);background:var(--card);border:2px solid var(--bd);border-radius:12px;padding:8px 14px;cursor:pointer;min-height:44px}
+button:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.tab[aria-selected="true"]{background:var(--ac);color:#fff;border-color:var(--ac)}
+:root[data-hc="1"] .tab[aria-selected="true"]{color:#000}
+.panel{display:none}.panel.on{display:block}
+.note{border-left:6px solid var(--ac);padding:6px 12px;background:var(--card);border-radius:8px;margin:10px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.card{display:flex;gap:10px;align-items:center;text-align:left;background:var(--card);border:2px solid var(--bd);border-radius:14px;padding:10px;width:100%}
+.card .em{font-size:2.2em;line-height:1}
+.card .act{display:block;font-size:.7em;color:var(--ac);font-weight:700}
+.card.sel{background:var(--sel);border-color:var(--ac)}
+.card.shake{animation:sh .4s}
+@keyframes sh{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+@media (prefers-reduced-motion:reduce){.card.shake{animation:none;border-color:var(--no)}}
+.slot{display:flex;gap:10px;align-items:center;border:2px dashed var(--bd);border-radius:14px;padding:8px 10px;margin:6px 0;min-height:54px}
+.slot.done{border:2px solid var(--ok);background:var(--card)}
+.num{background:var(--ac);color:#fff;border-radius:50%;min-width:34px;height:34px;display:grid;place-items:center;font-weight:700}
+:root[data-hc="1"] .num{color:#000}
+.msg{min-height:1.6em;font-weight:700;margin:8px 0}
+.ok{color:var(--ok)}.no{color:var(--no)}
+.opts{display:grid;gap:8px;margin:8px 0}
+.opt{text-align:left}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:10px 0}
+.col{border:3px solid var(--bd);border-radius:14px;padding:8px;min-height:90px;background:var(--card)}
+.col h3{margin:0 0 6px;font-size:1em}
+.mini{font-size:.85em;padding:6px 8px;margin:4px 0;border-radius:10px;border:1px solid var(--ok)}
+.col.b{border-top-color:#2f7fd1}.col.m{border-top-color:#d1a02f}.col.e{border-top-color:#a13fd1}
+textarea{width:100%;font:inherit;color:var(--fg);background:var(--card);border:2px solid var(--bd);border-radius:10px;padding:8px;min-height:70px;box-sizing:border-box}
+.prog{height:12px;background:var(--bd);border-radius:8px;overflow:hidden}.prog i{display:block;height:100%;background:var(--ok);width:0;transition:width .3s}
+</style></head><body><main>
+<h1>🎭 Macbeth: What Happens When?</h1>
+<div class="bar" role="toolbar" aria-label="Accessibility">
+<button id="aMinus" aria-label="Smaller text">A−</button><button id="aPlus" aria-label="Bigger text">A+</button>
+<button id="hc" aria-pressed="false">High contrast</button><button id="rd" aria-pressed="true">🔊 Read aloud: on</button>
+</div>
+<div class="bar" role="tablist">
+<button class="tab" role="tab" aria-selected="true" data-p="p1">1 · Picture Order</button>
+<button class="tab" role="tab" aria-selected="false" data-p="p2">2 · Cause → Effect</button>
+<button class="tab" role="tab" aria-selected="false" data-p="p3">3 · Beginning-Middle-End</button>
+</div>
+
+<section id="p1" class="panel on">
+<div class="note"><b>Tap the card that happens next.</b> No timer, no penalty. Use Hint if you’re stuck.</div>
+<div class="bar"><button id="lv" aria-pressed="true">Easy: 5 cards + Act labels</button><button id="hint">💡 Hint</button><button id="r1">↺ Restart</button></div>
+<div class="prog"><i id="pg1"></i></div><div id="m1" class="msg" aria-live="polite"></div>
+<div id="tl"></div><h2 style="font-size:1em">Card bank</h2><div id="bk" class="grid"></div>
+</section>
+
+<section id="p2" class="panel">
+<div class="note"><b>Every event causes the next one.</b> Read the cause, then tap what happened because of it.</div>
+<div class="prog"><i id="pg2"></i></div><div id="m2" class="msg" aria-live="polite"></div>
+<div id="ce"></div>
+</section>
+
+<section id="p3" class="panel">
+<div class="note"><b>Sort the story.</b> Tap a card, then tap the part of the story it belongs to. Then retell it in your own words.</div>
+<div class="prog"><i id="pg3"></i></div><div id="m3" class="msg" aria-live="polite"></div>
+<div id="bk3" class="grid"></div>
+<div class="cols" id="cols"></div>
+<div id="retell" hidden>
+<h2 style="font-size:1em">Retell it: use the sentence starters</h2>
+<div id="rt"></div><button id="spk">🔊 Read my story</button>
+</div>
+</section>
+
+<script>
+const E=[
+{e:"🔮",t:"The three witches tell Macbeth he will become king",a:"Act 1",g:"b"},
+{e:"✉️",t:"Lady Macbeth reads his letter and plans the murder",a:"Act 1",g:"b"},
+{e:"🗡️",t:"Macbeth kills King Duncan",a:"Act 2",g:"b"},
+{e:"👑",t:"Macbeth becomes king of Scotland",a:"Act 2–3",g:"b"},
+{e:"🌑",t:"Macbeth has Banquo murdered, but Fleance escapes",a:"Act 3",g:"m"},
+{e:"👻",t:"Banquo’s ghost appears at the royal banquet",a:"Act 3",g:"m"},
+{e:"🫧",t:"Three apparitions give Macbeth new prophecies",a:"Act 4",g:"m"},
+{e:"🩸",t:"Lady Macbeth sleepwalks and tries to wash away blood",a:"Act 5",g:"e"},
+{e:"⚔️",t:"Macduff defeats Macbeth, and Malcolm is crowned",a:"Act 5",g:"e"}];
+const $=s=>document.querySelector(s),R=document.documentElement;
+const sh=a=>[...a].sort(()=>Math.random()-.5);
+let rd=true;
+function say(t){if(!rd)return;try{speechSynthesis.cancel();speechSynthesis.speak(new SpeechSynthesisUtterance(t))}catch(x){}}
+let fs=20;const setFs=n=>{fs=Math.max(16,Math.min(32,n));R.style.setProperty("--fs",fs+"px")};
+$("#aPlus").onclick=()=>setFs(fs+3);$("#aMinus").onclick=()=>setFs(fs-3);
+$("#hc").onclick=e=>{const on=R.dataset.hc!=="1";on?R.dataset.hc="1":delete R.dataset.hc;e.target.setAttribute("aria-pressed",on)};
+$("#rd").onclick=e=>{rd=!rd;e.target.textContent="🔊 Read aloud: "+(rd?"on":"off");e.target.setAttribute("aria-pressed",rd)};
+document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{document.querySelectorAll(".tab").forEach(x=>x.setAttribute("aria-selected",x===b));document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("on",p.id===b.dataset.p))});
+const cardHTML=(x,act)=>`<span class="em" aria-hidden="true">${x.e}</span><span>${act?`<span class="act">${x.a}</span>`:""}${x.t}</span>`;
+function bump(c){c.classList.add("shake");setTimeout(()=>c.classList.remove("shake"),450)}
+
+/* Activity 1 */
+let easy=true,list,next,bank;
+function init1(){
+ list=easy?[0,4,2,7,8].sort((a,b)=>a-b).map(i=>E[i]):[0,1,2,3,4,5,7,8].map(i=>E[i]);
+ list=easy?[E[0],E[2],E[4],E[7],E[8]]:[E[0],E[1],E[2],E[3],E[4],E[5],E[7],E[8]];
+ next=0;bank=sh(list);$("#m1").textContent="";draw1()}
+function draw1(){
+ $("#pg1").style.width=(next/list.length*100)+"%";
+ $("#tl").innerHTML=list.map((x,i)=>i<next?`<div class="slot done"><span class="num">${i+1}</span>${cardHTML(x,1).replace('class="em"','class="em"')}</div>`:`<div class="slot"><span class="num">${i+1}</span><span>?</span></div>`).join("");
+ $("#bk").innerHTML="";
+ bank.filter(x=>list.indexOf(x)>=next).forEach(x=>{const b=document.createElement("button");b.className="card";b.innerHTML=cardHTML(x,easy);
+  b.onclick=()=>{say(x.t);if(x===list[next]){next++;$("#m1").innerHTML='<span class="ok">✔ Yes! That comes next.</span>';draw1();if(next===list.length){$("#m1").innerHTML='<span class="ok">🎉 You told the whole story in order!</span>';say("You told the whole story in order!")}}
+   else{bump(b);$("#m1").innerHTML='<span class="no">Not yet. Ask: what has to happen before this?</span>'}};
+  $("#bk").appendChild(b)});
+}
+$("#hint").onclick=()=>{if(next<list.length){const x=list[next];$("#m1").innerHTML=`<span class="no">💡 Look for ${x.a}: ${x.e}</span>`;say("Look for "+x.a)}};
+$("#lv").onclick=e=>{easy=!easy;e.target.textContent=easy?"Easy: 5 cards + Act labels":"Full: 8 cards, no Act labels";e.target.setAttribute("aria-pressed",easy);init1()};
+$("#r1").onclick=init1;
+
+/* Activity 2 */
+const CE=[
+{c:"🔮 The witches say Macbeth will be king.",o:["Macbeth and Lady Macbeth plan to take the throne","Macbeth forgets the prophecy and goes home","Duncan banishes the witches"],a:0},
+{c:"🗡️ Macbeth kills Duncan.",o:["Banquo becomes king right away","Duncan’s sons flee and Macbeth is crowned","Macbeth confesses to the guards"],a:1},
+{c:"😟 Macbeth fears Banquo’s children will rule.",o:["He hires murderers to kill Banquo","He gives Banquo half the kingdom","He invites Banquo to hide in England"],a:0},
+{c:"👻 Banquo’s ghost appears at the banquet.",o:["The guests cheer for Macbeth","Macbeth panics and the feast ends in chaos","Banquo is crowned"],a:1},
+{c:"💔 Macduff’s family is killed on Macbeth’s orders.",o:["Macduff joins Malcolm to fight Macbeth","Macduff swears loyalty to Macbeth","Macduff leaves Scotland forever"],a:0},
+{c:"🩸 Guilt grows inside Lady Macbeth.",o:["She becomes queen of England","She sleepwalks and tries to wash out the blood","She forgives Macduff"],a:1}];
+let ci=0,cs=0;
+function draw2(){
+ $("#pg2").style.width=(ci/CE.length*100)+"%";
+ if(ci>=CE.length){$("#ce").innerHTML=`<div class="note">🎉 Finished! Score: ${cs} of ${CE.length} on the first try.</div><button id="r2">↺ Play again</button>`;$("#r2").onclick=()=>{ci=0;cs=0;tries=0;$("#m2").textContent="";draw2()};return}
+ const q=CE[ci];
+ $("#ce").innerHTML=`<div class="card" style="margin-bottom:8px"><span><span class="act">CAUSE · ${ci+1} of ${CE.length}</span>${q.c}</span></div><div style="text-align:center;font-size:1.6em" aria-hidden="true">⬇️ so…</div><div class="opts" id="op"></div>`;
+ q.o.forEach((t,i)=>{const b=document.createElement("button");b.className="card opt";b.innerHTML=`<span class="num">${"ABC"[i]}</span><span>${t}</span>`;
+  b.onclick=()=>{say(t);if(i===q.a){if(tries===0)cs++;tries=0;$("#m2").innerHTML='<span class="ok">✔ Right! That’s the effect.</span>';ci++;setTimeout(draw2,700)}else{tries++;bump(b);b.disabled=true;$("#m2").innerHTML='<span class="no">Try again. Which one makes sense after the cause?</span>'}};
+  $("#op").appendChild(b)});
+ const s=document.createElement("button");s.textContent="🔊 Read the cause";s.onclick=()=>say(q.c.replace(/^\S+ /,""));$("#ce").appendChild(s);
+}
+let tries=0;
+
+/* Activity 3 */
+const G={b:"Beginning (Acts 1–2)",m:"Middle (Acts 3–4)",e:"End (Act 5)"};
+let sel=null,placed;
+function init3(){placed={b:[],m:[],e:[]};sel=null;$("#retell").hidden=true;$("#m3").textContent="";draw3()}
+function draw3(){
+ const left=sh(E).filter(x=>!Object.values(placed).flat().includes(x));
+ const n=9-left.length;$("#pg3").style.width=(n/9*100)+"%";
+ $("#bk3").innerHTML="";
+ left.forEach(x=>{const b=document.createElement("button");b.className="card"+(sel===x?" sel":"");b.innerHTML=cardHTML(x,0);b.onclick=()=>{sel=x;say(x.t);draw3()};$("#bk3").appendChild(b)});
+ $("#cols").innerHTML="";
+ Object.keys(G).forEach(k=>{const d=document.createElement("button");d.className="col "+k;d.style.textAlign="left";
+  d.innerHTML=`<h3>${{b:"🌅",m:"🌗",e:"🌙"}[k]} ${G[k]}</h3>`+placed[k].map(x=>`<div class="mini">${x.e} ${x.t}</div>`).join("");
+  d.onclick=()=>{if(!sel){$("#m3").innerHTML='<span class="no">First tap a card.</span>';return}
+   if(sel.g===k){placed[k].push(sel);sel=null;$("#m3").innerHTML='<span class="ok">✔ Good sorting!</span>';draw3();if(Object.values(placed).flat().length===9)done3()}
+   else{$("#m3").innerHTML=`<span class="no">Not there. Hint: this is from ${sel.a}.</span>`;bump(d)}};
+  $("#cols").appendChild(d)});
+}
+function done3(){$("#m3").innerHTML='<span class="ok">🎉 Sorted! Now retell it.</span>';$("#retell").hidden=false;
+ const st=["First, ","Then, ","In the end, "];
+ $("#rt").innerHTML=st.map((s,i)=>`<label>${["🌅","🌗","🌙"][i]} <textarea aria-label="${s}" placeholder="${s}…">${s}</textarea></label>`).join("")}
+$("#spk").onclick=()=>say([...document.querySelectorAll("#rt textarea")].map(t=>t.value).join(". "));
+init1();draw2();init3();
+</script></main></body></html>
